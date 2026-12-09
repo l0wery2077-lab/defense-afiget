@@ -1,1 +1,138 @@
-h1 {color : brown;}
+ *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #16181c;
+    color: #e2e4e8;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #21242b;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #d97724;
+}
+
+header h1 {
+    letter-spacing: 2px;
+    color: #ffffff;
+    font-size: 1.8rem;
+}
+
+nav {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: #b0b5bd;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+nav a:hover, nav a.active {
+    background-color: #d97724;
+    color: #ffffff;
+}
+
+main {
+    max-width: 900px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0 20px;
+    flex: 1;
+}
+
+.hero {
+    background-color: #21242b;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid #d97724;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background-color: #21242b;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #323640;
+}
+
+.card h3 {
+    color: #d97724;
+    margin-bottom: 10px;
+}
+
+.tip-box {
+    background-color: #2b221a;
+    border: 1px solid #d97724;
+    padding: 15px 20px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.tip-box strong {
+    color: #ff9d47;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #21242b;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #323640;
+}
+
+th {
+    background-color: #2a2e37;
+    color: #d97724;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #111316;
+    color: #777;
+    font-size: 0.9rem;
+    border-top: 1px solid #262930;
+}
